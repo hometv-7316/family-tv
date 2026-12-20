@@ -30,7 +30,7 @@ MAP = {
  "TennisChannel.us": [("RAKUTEN1", "UK:.Tennis.Channel.be"), ("US2", "Tennis.Channel.HD.us2")],
  "TennisChannel2.us": [("PLEX1", "plex.tv.Tennis.Channel.2.plex")],
  "UFC.us": [("PLEX1", "plex.tv.UFC.plex")],
- "WorldPokerTour.us": [("PLEX1", "plex.tv.The.World.Poker.Tour.plex"), ("RAKUTEN1", "UK:.World.Poker.Tour.be")],
+ "WorldPokerTour.us": [("RAKUTEN1", "UK:.World.Poker.Tour.be"), ("WHALETVPLUS1", "World.Poker.Tour.us")],
  "MrBeast.us": [("PLEX1", "plex.tv.MrBeast.plex")],
  "PropertyBrothers.us": [("PLEX1", "plex.tv.Property.Brothers.Channel.plex")],
  "ComedyTV.us": [("US2", "Comedy.TV.HD.us2")],
